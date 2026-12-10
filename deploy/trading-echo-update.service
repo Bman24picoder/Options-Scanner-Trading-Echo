@@ -1,0 +1,9 @@
+[Unit]
+Description=Test and deploy Trading Echo updates
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/TradingEcho
+ExecStart=/bin/bash %h/TradingEcho/deploy/update-linux.sh
+Environment=GIT_TERMINAL_PROMPT=0
+TimeoutStartSec=300

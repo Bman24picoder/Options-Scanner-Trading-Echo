@@ -1,1 +1,7 @@
-streamlit
+numpy>=2.1,<3
+pandas>=2.2.3,<4
+python-dotenv>=1,<2
+requests>=2.32,<3
+tzdata
+webull-openapi-python-sdk==3.1.2
+discord.py>=2.5,<3

@@ -1,0 +1,14 @@
+[Unit]
+Description=Trading Echo Discord command bot
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/TradingEcho
+ExecStart=%h/TradingEcho/.venv/bin/python -u discord_bot.py
+Restart=on-failure
+RestartSec=20
+
+[Install]
+WantedBy=default.target
